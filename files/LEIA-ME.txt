@@ -1,0 +1,17 @@
+POCKET MONSTROS
+===============
+Para gerar o .exe: de dois cliques em build.bat (precisa de Python instalado; marque "Add to PATH").
+O arquivo final aparece em dist\PocketMonstros.exe
+
+Para jogar sem gerar o .exe:  python main.py
+
+Controles: Setas/WASD mover | Z ou Enter confirmar | X ou Esc voltar
+- Ande na grama escura para encontrar monstros selvagens.
+- Na batalha: LUTAR, CAPTURAR (mais facil com o HP baixo) ou FUGIR.
+- A casa no meio do mapa cura seus monstros (entre pela porta).
+
+GITHUB (sem compilar no seu PC)
+-------------------------------
+1. Suba esta pasta inteira (incluindo .github) para um repositorio no GitHub.
+2. Abra a aba "Actions" do repositorio e espere o "Gerar PocketMonstros.exe" terminar (1-3 min).
+3. Clique na execucao concluida e baixe "PocketMonstros-windows" em Artifacts: dentro esta o .exe.

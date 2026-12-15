@@ -1,0 +1,24 @@
+name: Gerar PocketMonstros.exe
+
+on:
+  push:
+    branches: [main, master]
+  workflow_dispatch:
+
+jobs:
+  build-windows:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Instalar dependencias
+        run: python -m pip install pygame pyinstaller
+      - name: Gerar o .exe
+        run: python -m PyInstaller --onefile --windowed --name PocketMonstros main.py
+      - name: Guardar o .exe
+        uses: actions/upload-artifact@v4
+        with:
+          name: PocketMonstros-windows
+          path: dist/PocketMonstros.exe
